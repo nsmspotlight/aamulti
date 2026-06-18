@@ -1,0 +1,16 @@
+rggpu20 slots=1
+rggpu21 slots=1
+rggpu22 slots=1
+rggpu23 slots=1
+rggpu24 slots=1
+rggpu25 slots=1
+rggpu26 slots=1
+rggpu27 slots=1
+rggpu28 slots=1
+rggpu29 slots=1
+rggpu30 slots=1
+rggpu31 slots=1
+rggpu32 slots=1
+rggpu33 slots=1
+rggpu34 slots=1
+rggpu35 slots=1

@@ -1,0 +1,16 @@
+rank 0=rggpu20 slot=0
+rank 1=rggpu21 slot=0
+rank 2=rggpu22 slot=0
+rank 3=rggpu23 slot=0
+rank 4=rggpu24 slot=0
+rank 5=rggpu25 slot=0
+rank 6=rggpu26 slot=0
+rank 7=rggpu27 slot=0
+rank 8=rggpu28 slot=0
+rank 9=rggpu29 slot=0
+rank 10=rggpu30 slot=0
+rank 11=rggpu31 slot=0
+rank 12=rggpu32 slot=0
+rank 13=rggpu33 slot=0
+rank 14=rggpu34 slot=0
+rank 15=rggpu35 slot=0

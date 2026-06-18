@@ -1,0 +1,19 @@
+range    0    150  0.1  1 1
+range    150  300  0.1  1 1
+range    300  500  0.1  1 1
+range    500  900  0.2  1 1
+range    900  1000 0.4  2 2
+
+selected_card_id 1
+
+sigma_cutoff    6
+sigma_constant  3.0
+max_boxcar_width_in_sec 10.0
+
+zerodm
+analysis
+baselinenoise
+set_bandpass_average
+output_DDTR_normalization
+
+scan 49_019_20251104_215506
